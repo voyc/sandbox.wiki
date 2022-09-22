@@ -25,8 +25,8 @@ PHP entry point
 
 Python entry point  
 a2hosting, cPanel, Setup Python App, sets entry point to 
-  sandbox.voyc.com/pvc/  
-  webprod/sandbox/sandbox/html/pvc/wsgi.py, function application()  
+    https://sandbox.voyc.com/pvc/  
+    webprod/sandbox/sandbox/html/pvc/wsgi.py, function application()  
 
 test Comm
   * python pvc
