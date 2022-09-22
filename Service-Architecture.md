@@ -20,8 +20,11 @@
 Comm is the javascript object used to call services, both php and python.
 It has one public method: request().
 
-PHP entry point
-./htaccess url rewrite changes /svc/ to svc.php, the entry point for php services
+PHP entry point  
+./htaccess url rewrite changes /svc/ to svc.php, the entry point
+
+    https://sandbox.voyc.com/svc/
+    webprod/sandbox/sandbox/html/svc.php
 
 Python entry point  
 a2hosting, cPanel, Setup Python App, sets entry point to  
