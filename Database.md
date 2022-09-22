@@ -1,4 +1,4 @@
-# database
+# Database
 
 The A2 Hosting installation of phpPgAdmin is bogus.  
 There is no way to login.  
