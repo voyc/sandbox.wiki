@@ -23,8 +23,10 @@ It has one public method: request().
 PHP entry point
 ./htaccess url rewrite changes /svc/ to svc.php, the entry point for php services
 
-Python entry point
-a2hosting, cPanel, setup Python app, sets entry point to passenger_wsgi.py, function application()
+Python entry point  
+a2hosting, cPanel, Setup Python App, sets entry point to 
+  sandbox.voyc.com/pvc/  
+  webprod/sandbox/sandbox/html/pvc/wsgi.py, function application()  
 
 test Comm
   * python pvc
