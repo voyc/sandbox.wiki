@@ -1,4 +1,4 @@
-Welcome to the sandbox wiki!
+# Sandbox Wiki
 
     tail -f sandbox.log | sed '/ruby/d;/   import/d'
     
