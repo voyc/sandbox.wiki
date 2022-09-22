@@ -4,6 +4,17 @@ Welcome to the sandbox wiki!
     
     source /home/voyccom/virtualenv/webprod/sandbox/sandbox/html/pvc/3.7/bin/activate
 
+### database
+
+The A2 Hosting installation of phpPgAdmin is bogus.  Do everything from psql.
+
+    psql -U voyccom_jhagstrand -d voyccom_mai
+    password is in .pgpass
+    \h list SQL commands
+    \? list psql commands
+    \dt list tables in public schema
+    SELECT * FROM information_schema.tables WHERE table_schema = 'mai';
+
 ### directory architecture
 
     /webprod                                    - root for all apps
