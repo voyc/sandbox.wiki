@@ -1,6 +1,8 @@
 # database
 
-The A2 Hosting installation of phpPgAdmin is bogus.  Do everything from psql.
+The A2 Hosting installation of phpPgAdmin is bogus.  
+There is no way to login.  
+Do everything from psql.  
 
     psql -U voyccom_jhagstrand -d voyccom_mai
     password is in .pgpass
