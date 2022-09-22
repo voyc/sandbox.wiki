@@ -24,7 +24,7 @@ PHP entry point
 ./htaccess url rewrite changes /svc/ to svc.php, the entry point for php services
 
 Python entry point  
-a2hosting, cPanel, Setup Python App, sets entry point to 
+a2hosting, cPanel, Setup Python App, sets entry point to  
     https://sandbox.voyc.com/pvc/  
     webprod/sandbox/sandbox/html/pvc/wsgi.py, function application()  
 
