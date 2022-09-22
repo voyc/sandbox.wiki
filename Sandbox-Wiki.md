@@ -63,6 +63,19 @@ test Comm
 <li>add .htaccess with a lsapi_phpini directive to apply php.ini to all folders.</li>
 </ul>
 
+### Python Scripts
+
+I can test my python script from the command line.</br>
+python index.cgi</br>
+</br>
+In the default a2hosting account, I can run any version of python.</br/>
+python --version</br/>
+python3 --version</br/>
+python3.7 --version</br/>
+</br>
+I can also create a virtual environment, in which I can use pip to install packages.</br>
+Then I can use this environment to run cgi scripts.</br>
+
 ### Python Web App
 
 We already have python cgi available, as in <a href=index.cgi>index.cgi</a>.
