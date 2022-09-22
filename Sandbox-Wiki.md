@@ -31,3 +31,10 @@ The A2 Hosting installation of phpPgAdmin is bogus.  Do everything from psql.
     http://sandbox.voyc.com/index.php           - main page
     http://sandbox.voyc.com/svc/getalpha        - php service
     http://sandbox.voyc.com/pvc/getsmart        - python service
+
+### Service architecture
+
+Comm is the javascript object used to call services, both php and python.
+It has one public method: request().
+
+
