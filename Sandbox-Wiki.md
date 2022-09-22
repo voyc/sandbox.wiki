@@ -46,11 +46,11 @@ a2hosting, cPanel, setup Python app, sets entry point to passenger_wsgi.py, func
 test Comm
   * python pvc
   * pack and unpack complex javascript objects
-equally effectively in php and python
-set of stock test services, svc and pvc
-to test various aspects
-guru echo
-mai database read
-push complex object for database update
-plot graphic and display in webpage
+  * equally effectively in php and python
+  * set of stock test services, svc and pvc
+  * to test various aspects
+  * guru echo
+  * mai database read
+  * push complex object for database update
+  * plot graphic and display in webpage
 
