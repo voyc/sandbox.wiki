@@ -13,9 +13,9 @@
     /webprod/sandbox/sandbox/php                - php services
 
 ### url architecture
-    http://sandbox.voyc.com/index.php           - main page
-    http://sandbox.voyc.com/svc/getalpha        - php service
-    http://sandbox.voyc.com/pvc/getsmart        - python service
+    https://sandbox.voyc.com/index.php           - main page
+    https://sandbox.voyc.com/svc/getalpha        - php service
+    https://sandbox.voyc.com/pvc/getsmart        - python service
 
 Comm is the javascript object used to call services, both php and python.
 It has one public method: request().
@@ -25,8 +25,8 @@ PHP entry point
 
 Python entry point  
 a2hosting, cPanel, Setup Python App, sets entry point to  
-    https://sandbox.voyc.com/pvc/  
-    webprod/sandbox/sandbox/html/pvc/wsgi.py, function application()  
+    https://sandbox.voyc.com/pvc/
+    webprod/sandbox/sandbox/html/pvc/wsgi.py, function application()
 
 test Comm
   * python pvc
