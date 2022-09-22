@@ -4,3 +4,19 @@ Welcome to the sandbox wiki!
     
     source /home/voyccom/virtualenv/webprod/sandbox/sandbox/html/pvc/3.7/bin/activate
 
+### directory architecture
+
+    /webprod                                    - root for all apps
+    /webprod/sandbox                            - git clone location
+    /webprod/sandbox/sandbox/                   - repository
+    /webprod/sandbox/sandbox/.git
+    /webprod/sandbox/sandbox/html                       - document root
+    /webprod/sandbox/sandbox/html/svc.php               - php service entry point
+    /webprod/sandbox/sandbox/html/pvc/wsgi.py   - python service entry point
+    /webprod/sandbox/sandbox/python                     - python services
+    /webprod/sandbox/sandbox/php                        - php services
+
+### url architecture
+    http://sandbox.voyc.com/index.php           - main page
+    http://sandbox.voyc.com/svc/getalpha                - php service
+    http://sandbox.voyc.com/pvc/getsmart                - python service
