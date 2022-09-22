@@ -43,4 +43,9 @@ test Comm
   * push complex object for database update
   * plot graphic and display in webpage
 
+test example services
+  * PHP GET, receive JSON
+  * Python GET, receive JSON
+  * PHP POST, send JSON, receive JSON
+  * Python POST, send JSON, receive JSON
 
