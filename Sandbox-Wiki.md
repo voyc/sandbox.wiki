@@ -37,4 +37,9 @@ The A2 Hosting installation of phpPgAdmin is bogus.  Do everything from psql.
 Comm is the javascript object used to call services, both php and python.
 It has one public method: request().
 
+PHP entry point
+./htaccess url rewrite changes /svc/ to svc.php, the entry point for php services
+
+Python entry point
+a2hosting, cPanel, setup Python app, sets entry point to passenger_wsgi.py, function application()
 
