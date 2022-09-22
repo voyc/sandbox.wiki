@@ -44,8 +44,7 @@ test Comm
   * plot graphic and display in webpage
 
 test example services
-  * PHP GET, receive JSON
-  * Python GET, receive JSON
-  * PHP POST, send JSON, receive JSON
-  * Python POST, send JSON, receive JSON
-
+  * svc/echo: PHP GET, receive JSON
+  * pvc/echo: Python GET, receive JSON
+  * svc/getmai: PHP POST, send JSON, receive JSON
+  * pvc/getmai: Python POST, send JSON, receive JSON
